@@ -1,0 +1,71 @@
+.strip {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 12px 2px;
+  flex: none;
+  scrollbar-width: thin;
+}
+
+.chip {
+  position: relative;
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-width: 58px;
+  padding: 8px 8px 10px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text-2);
+  transition: transform 0.18s, border-color 0.18s;
+}
+
+.chip:hover {
+  border-color: #d9d0c2;
+  transform: translateY(-1px);
+}
+
+.active {
+  background: var(--text-1);
+  border-color: var(--text-1);
+  color: #fff;
+  box-shadow: var(--shadow-md);
+}
+
+.date {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.week {
+  font-size: 11px;
+  opacity: 0.72;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  margin-top: 2px;
+}
+
+.badge {
+  position: absolute;
+  top: -7px;
+  right: -4px;
+  font-size: 10px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  white-space: nowrap;
+}
+
+.active .badge {
+  background: #fff;
+  color: var(--accent);
+}

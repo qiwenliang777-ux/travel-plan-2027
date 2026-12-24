@@ -1,0 +1,55 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+.layout {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  gap: 14px;
+  padding: 14px 22px 18px;
+}
+
+.mapCol {
+  flex: 1 1 62%;
+  min-width: 0;
+  min-height: 0;
+}
+
+.side {
+  flex: 0 0 38%;
+  max-width: 480px;
+  min-width: 344px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 0;
+}
+
+@media (max-width: 900px) {
+  .app {
+    height: auto;
+    min-height: 100dvh;
+    overflow: visible;
+  }
+  .layout {
+    flex-direction: column;
+    padding: 10px 12px 18px;
+    gap: 10px;
+  }
+  .mapCol {
+    height: 42vh;
+    min-height: 260px;
+    flex: none;
+  }
+  .side {
+    flex: none;
+    max-width: none;
+    min-width: 0;
+  }
+}

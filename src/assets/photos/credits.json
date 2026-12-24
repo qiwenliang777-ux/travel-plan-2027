@@ -1,0 +1,185 @@
+{
+  "generatedAt": "2026-12-03T15:20:22.124Z",
+  "photos": [
+    {
+      "id": "k-cuihu",
+      "name": "翠湖公园",
+      "file": "k-cuihu.jpg",
+      "artist": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Southwest_part_of_Cuihu_Park,_Kunming_(20240214121712).jpg",
+      "width": 800,
+      "bytes": 144293
+    },
+    {
+      "id": "k-jiangwutang",
+      "name": "云南陆军讲武堂",
+      "file": "k-jiangwutang.jpg",
+      "artist": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kunming_Yunnan_Lujun_Jiangwutang_Jiuzhi_2014.09.26_18-26-32.jpg",
+      "width": 800,
+      "bytes": 160919
+    },
+    {
+      "id": "k-nanping",
+      "name": "南屏街",
+      "file": "k-nanping.jpg",
+      "artist": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kunming_(9964806713).jpg",
+      "width": 800,
+      "bytes": 160805
+    },
+    {
+      "id": "k-jinma",
+      "name": "金马碧鸡坊",
+      "file": "k-jinma.jpg",
+      "artist": "tak.wing",
+      "license": "CC BY-SA 2.0",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jinma_Fang_-_5059287761.jpg",
+      "width": 800,
+      "bytes": 257156
+    },
+    {
+      "id": "k-dounan",
+      "name": "斗南花市",
+      "file": "k-dounan.jpg",
+      "artist": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Notice_for_passengers_to_Dounan_Flower_Market_at_L1_Dounan_Station_(20210322152436).jpg",
+      "width": 800,
+      "bytes": 204743
+    },
+    {
+      "id": "k-yuantong",
+      "name": "圆通寺",
+      "file": "k-yuantong.jpg",
+      "artist": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:55606-Kunming-Yuantong-Temple.jpg",
+      "width": 800,
+      "bytes": 226892
+    },
+    {
+      "id": "k-haigeng",
+      "name": "海埂大坝",
+      "file": "k-haigeng.jpg",
+      "artist": "Ngguls",
+      "license": "CC BY-SA 4.0",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:20260222_Kunming_Dianchi_Lake,_looking_at_the_West_Mountain_from_the_East_Bank_02.jpg",
+      "width": 800,
+      "bytes": 171646
+    },
+    {
+      "id": "k-xishan",
+      "name": "西山龙门",
+      "file": "k-xishan.jpg",
+      "artist": "Colin W",
+      "license": "CC BY-SA 3.0",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_Dragon_Gate,_Western_Hill,_Kunming_-_panoramio.jpg",
+      "width": 800,
+      "bytes": 205020
+    },
+    {
+      "id": "j-zhujia",
+      "name": "朱家花园",
+      "file": "j-zhujia.jpg",
+      "artist": "David Stanley from Nanaimo, Canada",
+      "license": "CC BY 2.0",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Zhu_Family_Garden_(48671110343).jpg",
+      "width": 800,
+      "bytes": 253720
+    },
+    {
+      "id": "j-chaoyang",
+      "name": "朝阳楼",
+      "file": "j-chaoyang.jpg",
+      "artist": "User:Vmenkov",
+      "license": "CC BY-SA 3.0",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jianshui_-_Chaoyang_Gate_-_P1370485.JPG",
+      "width": 800,
+      "bytes": 143580
+    },
+    {
+      "id": "j-zitao",
+      "name": "紫陶街",
+      "file": "j-zitao.jpg",
+      "artist": "Matthieu Lelievre",
+      "license": "CC BY-SA 2.0",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jianshui_purple_pottery_-_45981422681.jpg",
+      "width": 800,
+      "bytes": 148724
+    },
+    {
+      "id": "j-wenmiao",
+      "name": "建水文庙",
+      "file": "j-wenmiao.jpg",
+      "artist": "Anja Disseldorp",
+      "license": "CC BY 2.0",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:China_Jianshui_-_Confucius_Temple_-_5421272982.jpg",
+      "width": 800,
+      "bytes": 172585
+    },
+    {
+      "id": "j-linanfu",
+      "name": "临安府署",
+      "file": "j-linanfu.jpg",
+      "artist": "源義信",
+      "license": "CC BY 4.0",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:2025-02-07_Lin%27an_Prefectural_Office,_Jianshui,_Yunnan_%E9%9B%B2%E5%8D%97%E5%BB%BA%E6%B0%B4%E8%87%A8%E5%AE%89%E5%BA%9C%E7%BD%B2_14.jpg",
+      "width": 800,
+      "bytes": 279878
+    },
+    {
+      "id": "j-shuanglong",
+      "name": "双龙桥",
+      "file": "j-shuanglong.jpg",
+      "artist": "User:Vmenkov",
+      "license": "CC BY-SA 3.0",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jianshui_-_Double_Dragon_Bridge_-_P1370294.JPG",
+      "width": 800,
+      "bytes": 174120
+    },
+    {
+      "id": "j-tuanshan",
+      "name": "团山民居",
+      "file": "j-tuanshan.jpg",
+      "artist": "David Stanley from Nanaimo, Canada",
+      "license": "CC BY 2.0",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Tuanshan_House_(48688428966).jpg",
+      "width": 800,
+      "bytes": 175974
+    },
+    {
+      "id": "j-train",
+      "name": "临安站",
+      "file": "j-train.jpg",
+      "artist": "User:Vmenkov",
+      "license": "CC BY-SA 3.0",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jianshui_Station_-_P1360867.JPG",
+      "width": 800,
+      "bytes": 93407
+    },
+    {
+      "id": "j-yanzidong",
+      "name": "燕子洞",
+      "file": "j-yanzidong.jpg",
+      "artist": "Anja Disseldorp",
+      "license": "CC BY 2.0",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:China_district_Jianshui_-_Yanzi_Dong_-_Swallows_cave_-_5421301866.jpg",
+      "width": 800,
+      "bytes": 190627
+    },
+    {
+      "id": "j-linanlu",
+      "name": "建水临安路",
+      "file": "j-linanlu.jpg",
+      "artist": "User:Vmenkov",
+      "license": "CC BY-SA 3.0",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jianshui_-_old_city_-_P1370486.JPG",
+      "width": 800,
+      "bytes": 214693
+    }
+  ]
+}

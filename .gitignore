@@ -1,0 +1,13 @@
+node_modules
+dist
+dist-single
+.env
+.env.local
+*.local
+.DS_Store
+.tools
+.qr-preview.png
+2027春节云南自驾行程.html
+.arts
+.codeartsdoer
+.security.gh-token
