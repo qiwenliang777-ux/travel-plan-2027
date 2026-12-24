@@ -34,15 +34,16 @@ jobs:
         env:
           VITE_AMAP_KEY: ${{ secrets.VITE_AMAP_KEY || vars.VITE_AMAP_KEY }}
           VITE_AMAP_SECURITY_CODE: ${{ secrets.VITE_AMAP_SECURITY_CODE || vars.VITE_AMAP_SECURITY_CODE }}
-        run: npm run build -- --base=/${{ github.event.repository.name }}/
+        # 用 single 模式构建：IIFE + ES2017 + 单文件内联，兼容微信内置浏览器（不执行 ES module）
+        run: npm run build:single
 
       - name: Add .nojekyll
-        run: touch dist/.nojekyll
+        run: touch dist-single/.nojekyll
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: dist-single
 
   deploy:
     needs: build
